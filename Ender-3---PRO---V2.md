@@ -13,7 +13,7 @@ Nullam laoreet neque non ligula luctus ullamcorper. Maecenas in varius tortor. C
 
  <tr>
   <td><b>Scheda madre BIGTREETECH SKR MINI E2 V2</b></td>
-  <td><href>https://it.aliexpress.com/item/4001050145015.html</href></td>
+  <td>https://it.aliexpress.com/item/4001050145015.html</td>
  </tr>
 
 <tr>
