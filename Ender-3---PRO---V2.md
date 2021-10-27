@@ -7,8 +7,8 @@ Nullam laoreet neque non ligula luctus ullamcorper. Maecenas in varius tortor. C
 
 <table>
  <tr>
-  <td><b>PARTS</b></td>
-  <td>Link</td>
+  <td><b>Parts</b></td>
+  <td><b>Link</b></td>
  </tr>
 
  <tr>
