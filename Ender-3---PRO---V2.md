@@ -1,4 +1,4 @@
-# **I migliori aggiornamenti e modifiche di Creality Ender 3/Pro/v2**
+# **I migliori MOD Creality Ender 3/Pro/v2**
 
 
 L'Ender 3 è una straordinaria stampante 3D, è difficile trovarne uno che ti dia stampe migliori fin da subito.
